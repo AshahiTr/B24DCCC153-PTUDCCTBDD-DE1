@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">Quản Lý Nhân Sự</string>
+    <string name="add_employee">Thêm nhân viên</string>
+    <string name="edit_employee">Sửa nhân viên</string>
+    <string name="delete">Xóa</string>
+    <string name="cancel">Hủy</string>
+    <string name="save">Lưu</string>
+    <string name="search">Tìm kiếm...</string>
+    <string name="filter">Lọc</string>
+    <string name="highest_salary">Lương cao nhất</string>
+    <string name="sort_salary">Sắp xếp lương</string>
+    <string name="employee_code">Mã nhân viên</string>
+    <string name="full_name">Họ tên</string>
+    <string name="basic_salary">Lương cơ bản</string>
+    <string name="employee_type">Loại nhân viên</string>
+    <string name="staff">Nhân viên</string>
+    <string name="manager">Giám đốc</string>
+    <string name="intern">Thực tập sinh</string>
+    <string name="work_days">Số ngày công</string>
+    <string name="allowance">Phụ cấp chức vụ</string>
+    <string name="work_hours">Số giờ làm việc</string>
+</resources>
